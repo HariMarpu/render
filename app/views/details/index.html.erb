@@ -1,0 +1,21 @@
+<h2>All Details</h2>
+
+<table>
+  <tr>
+    <th>Name</th>
+    <th>Age</th>
+    <th>Email</th>
+    <th>Rank</th>
+  </tr>
+
+  <% @details.each do |detail| %>
+    <tr>
+      <td><%= detail.name %></td>
+      <td><%= detail.age %></td>
+      <td><%= detail.email %></td>
+      <td><%= detail.rank %></td>
+    </tr>
+  <% end %>
+</table>
+
+<%= link_to "Add New Detail", new_detail_path %>
